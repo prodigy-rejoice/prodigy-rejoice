@@ -51,7 +51,6 @@ I'm a software engineer who builds mobile apps end to end: **Flutter and Dart** 
   <a href="https://nodejs.org"><img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" title="Node.js"/></a>
   <a href="https://www.typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" title="TypeScript"/></a>
   <a href="https://www.rust-lang.org"><img src="https://skillicons.dev/icons?i=rust" width="48" height="48" alt="Rust" title="Rust"/></a>
-  <br/>
   <a href="https://onesignal.com"><img src="assets/onesignal.svg" width="48" height="48" alt="OneSignal" title="OneSignal"/></a>
   <a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" title="Docker"/></a>
   <a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" title="Git"/></a>
