@@ -1,0 +1,32 @@
+# Draws the snake that eats the contribution graph on the profile.
+# Runs daily and writes snake-light.svg and snake-dark.svg to the `output` branch.
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?palette=github-light&color_snake=#d9542b&color_dots=#efebe6,#f6c7b5,#ee9a7a,#e2703f,#d9542b
+            dist/snake-dark.svg?palette=github-dark&color_snake=#ff8a65&color_dots=#16141d,#4a2a22,#8a4632,#c9644a,#ff8a65
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
