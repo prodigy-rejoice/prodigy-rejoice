@@ -43,9 +43,21 @@ I'm a software engineer who builds mobile apps end to end: **Flutter and Dart** 
 ## 🧰 Toolbox
 
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,swift,firebase,supabase,nodejs,ts,rust&perline=8" alt="Flutter, Dart, Swift, Firebase, Supabase, Node.js, TypeScript, Rust"/>
+  <a href="https://flutter.dev"><img src="https://skillicons.dev/icons?i=flutter" width="48" height="48" alt="Flutter" title="Flutter"/></a>
+  <a href="https://dart.dev"><img src="https://skillicons.dev/icons?i=dart" width="48" height="48" alt="Dart" title="Dart"/></a>
+  <a href="https://developer.apple.com/swift/"><img src="https://skillicons.dev/icons?i=swift" width="48" height="48" alt="Swift" title="Swift"/></a>
+  <a href="https://firebase.google.com"><img src="https://skillicons.dev/icons?i=firebase" width="48" height="48" alt="Firebase" title="Firebase"/></a>
+  <a href="https://supabase.com"><img src="https://skillicons.dev/icons?i=supabase" width="48" height="48" alt="Supabase" title="Supabase"/></a>
+  <a href="https://nodejs.org"><img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" title="Node.js"/></a>
+  <a href="https://www.typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" title="TypeScript"/></a>
+  <a href="https://www.rust-lang.org"><img src="https://skillicons.dev/icons?i=rust" width="48" height="48" alt="Rust" title="Rust"/></a>
   <br/>
-  <img src="https://skillicons.dev/icons?i=tensorflow,docker,git,github,githubactions,figma&perline=8" alt="TensorFlow, Docker, Git, GitHub, GitHub Actions, Figma"/>
+  <a href="https://www.tensorflow.org"><img src="https://skillicons.dev/icons?i=tensorflow" width="48" height="48" alt="TensorFlow" title="TensorFlow"/></a>
+  <a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" title="Docker"/></a>
+  <a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" title="Git"/></a>
+  <a href="https://github.com"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" title="GitHub"/></a>
+  <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" width="48" height="48" alt="GitHub Actions" title="GitHub Actions"/></a>
+  <a href="https://www.figma.com"><img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma" title="Figma"/></a>
 </p>
 
 Also: SwiftUI · Stacked (MVVM) · Maestro · OneSignal · Pusher · Monnify · Gemini · Groq · OpenTelemetry · Solana · Sui
