@@ -52,15 +52,13 @@ I'm a software engineer who builds mobile apps end to end: **Flutter and Dart** 
   <a href="https://www.typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" title="TypeScript"/></a>
   <a href="https://www.rust-lang.org"><img src="https://skillicons.dev/icons?i=rust" width="48" height="48" alt="Rust" title="Rust"/></a>
   <br/>
-  <a href="https://www.tensorflow.org"><img src="https://skillicons.dev/icons?i=tensorflow" width="48" height="48" alt="TensorFlow" title="TensorFlow"/></a>
+  <a href="https://onesignal.com"><img src="assets/onesignal.svg" width="48" height="48" alt="OneSignal" title="OneSignal"/></a>
   <a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" title="Docker"/></a>
   <a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" title="Git"/></a>
   <a href="https://github.com"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" title="GitHub"/></a>
   <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" width="48" height="48" alt="GitHub Actions" title="GitHub Actions"/></a>
   <a href="https://www.figma.com"><img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma" title="Figma"/></a>
 </p>
-
-Also: SwiftUI · Stacked (MVVM) · Maestro · OneSignal · Pusher · Monnify · Gemini · Groq · OpenTelemetry · Solana · Sui
 
 ## 🐍 Activity
 
