@@ -19,9 +19,7 @@
 I'm a software engineer who builds mobile apps end to end: **Flutter and Dart** for most of my work, and **Swift and SwiftUI** for native iOS. I like the hard parts of shipping: offline-first sync, payments, design systems, and making AI features behave when real users touch them.
 
 - 🔭 **Now:** shipping native iOS (SwiftUI) and Flutter apps to real users
-- 🤖 **Exploring:** AI agents with guardrails, observability with OpenTelemetry, on-chain apps
-- 🏆 **Hackathons & bounties:** Superteam × Zeroclaw bounty, WeMakeDevs × SigNoz, and more
-- 🎓 **Studied:** Computer Science, Redeemer's University
+- 🤖 **Exploring:** Learning and becoming better at software and product engineering
 
 ## 🚀 Featured projects
 
