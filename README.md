@@ -8,18 +8,20 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=F07A52&center=true&vCenter=true&width=640&lines=Flutter+%26+iOS+apps+that+real+people+use;Offline-first+payments+%C2%B7+NFC+%C2%B7+on-device+ML;AI+agents+that+ask+before+they+act" alt="Flutter and iOS apps, offline-first payments, AI agents" />
 
-<a href="https://www.linkedin.com/in/rejoiceomotunwase"><img src="https://img.shields.io/badge/LinkedIn-rejoiceomotunwase-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://x.com/prodigy_rejoice"><img src="https://img.shields.io/badge/X-@prodigy__rejoice-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-<a href="mailto:omotunwaserejoice@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hi-d9542b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/rejoiceomotunwase"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://x.com/prodigy_rejoice"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+<a href="mailto:omotunwaserejoice@gmail.com"><img src="https://img.shields.io/badge/Email-d9542b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
 ## 👋 About me
 
-I'm a software engineer who builds mobile apps end to end: **Flutter and Dart** for most of my work, and **Swift and SwiftUI** for native iOS. I like the hard parts of shipping: offline-first sync, payments, design systems, and making AI features behave when real users touch them.
+I'm a software engineer from Nigeria who builds mobile apps end to end: **Flutter and Dart** for most of my work, and **Swift and SwiftUI** for native iOS. I like the hard parts of shipping: offline-first sync, payments, design systems, and making AI features behave when real users touch them.
 
 - 🔭 **Now:** shipping native iOS (SwiftUI) and Flutter apps to real users
-- 🤖 **Exploring:** Learning and becoming better at software and product engineering
+- 🤖 **Exploring:** AI agents with guardrails, observability with OpenTelemetry, on-chain apps
+- 🏆 **Hackathons & bounties:** Superteam × Zeroclaw bounty, WeMakeDevs × SigNoz, and more
+- 🎓 **Studied:** Computer Science, Redeemer's University
 
 ## 🚀 Featured projects
 
